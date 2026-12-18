@@ -1,0 +1,67 @@
+name: Tennis court checker
+
+# Each run checks for ~5.5 hours, then starts the next run itself, because
+# GitHub's own schedule is unreliable. The hourly schedule is only a backup
+# restart. Midnight-6 am Vancouver time the checker idles (no logins).
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = normal, test = send a test alert, dryrun = list open slots in the log"
+        default: "check"
+        type: choice
+        options: [check, test, dryrun]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: court-checker
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - run: |
+          git config user.name "court-checker"
+          git config user.email "court-checker@users.noreply.github.com"
+
+      - name: Check courts
+        env:
+          TC_USERNAME: ${{ secrets.TC_USERNAME }}
+          TC_PASSWORD: ${{ secrets.TC_PASSWORD }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WHATSAPP_RECIPIENTS: ${{ secrets.WHATSAPP_RECIPIENTS }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          MODE: ${{ github.event.inputs.mode || 'check' }}
+          RUN_SECONDS: "19800"
+        run: python tc_run.py
+
+      - name: Save state
+        if: always() && (github.event.inputs.mode || 'check') == 'check'
+        run: |
+          git add state.json
+          git diff --cached --quiet || (git commit -m "update court state" -q && git pull --rebase -q && git push -q)
+
+      - name: Start next run
+        if: always() && (github.event.inputs.mode || 'check') == 'check'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ job.status }}" != "success" ]; then sleep 120; fi
+          gh workflow run court-checker.yml --ref main -f mode=check
