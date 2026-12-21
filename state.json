@@ -5,7 +5,16 @@
   "langley|hard-courts|2026-12-22": [],
   "langley|hard-courts|2026-12-23": [],
   "langley|hard-courts|2026-12-24": [],
-  "langley|hard-courts|2026-12-25": [],
+  "langley|hard-courts|2026-12-25": [
+   [
+    "Hard Court 4",
+    720
+   ],
+   [
+    "Hard Court 4",
+    780
+   ]
+  ],
   "langley|hard-courts|2026-12-26": [],
   "langley|hard-courts|2026-12-27": [],
   "surrey|hard-courts|2026-12-20": [
@@ -43,7 +52,12 @@
     1320
    ]
   ],
-  "surrey|hard-courts|2026-12-27": []
+  "surrey|hard-courts|2026-12-27": [
+   [
+    "Hard Court 5",
+    1080
+   ]
+  ]
  },
  "last_error_alert": 1797634999.6330974
 }
