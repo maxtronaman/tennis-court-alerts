@@ -11,10 +11,6 @@
   "surrey|hard-courts|2026-12-20": [
    [
     "Hard Court 1",
-    1260
-   ],
-   [
-    "Hard Court 1",
     1320
    ]
   ],
@@ -38,7 +34,12 @@
     1320
    ]
   ],
-  "surrey|hard-courts|2026-12-27": []
+  "surrey|hard-courts|2026-12-27": [
+   [
+    "Hard Court 4",
+    1260
+   ]
+  ]
  },
  "last_error_alert": 1797634999.6330974
 }
