@@ -1,30 +1,21 @@
 {
  "days": {
-  "langley|hard-courts|2026-12-22": [],
-  "langley|hard-courts|2026-12-23": [],
-  "langley|hard-courts|2026-12-24": [],
   "langley|hard-courts|2026-12-25": [],
   "langley|hard-courts|2026-12-26": [],
   "langley|hard-courts|2026-12-27": [],
   "langley|hard-courts|2026-12-28": [],
   "langley|hard-courts|2026-12-29": [],
-  "surrey|hard-courts|2026-12-22": [],
-  "surrey|hard-courts|2026-12-23": [
-   [
-    "Hard Court 3",
-    1260
-   ],
-   [
-    "Hard Court 3",
-    1320
-   ]
-  ],
-  "surrey|hard-courts|2026-12-24": [],
+  "langley|hard-courts|2026-12-30": [],
+  "langley|hard-courts|2026-12-31": [],
+  "langley|hard-courts|2027-01-01": [],
   "surrey|hard-courts|2026-12-25": [],
   "surrey|hard-courts|2026-12-26": [],
   "surrey|hard-courts|2026-12-27": [],
   "surrey|hard-courts|2026-12-28": [],
-  "surrey|hard-courts|2026-12-29": []
+  "surrey|hard-courts|2026-12-29": [],
+  "surrey|hard-courts|2026-12-30": [],
+  "surrey|hard-courts|2026-12-31": [],
+  "surrey|hard-courts|2027-01-01": []
  },
  "last_error_alert": 1797634999.6330974
 }
