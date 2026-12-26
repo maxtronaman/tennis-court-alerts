@@ -3,9 +3,36 @@
   "langley|hard-courts|2026-12-25": [],
   "langley|hard-courts|2026-12-26": [],
   "langley|hard-courts|2026-12-27": [],
-  "langley|hard-courts|2026-12-28": [],
-  "langley|hard-courts|2026-12-29": [],
-  "langley|hard-courts|2026-12-30": [],
+  "langley|hard-courts|2026-12-28": [
+   [
+    "Hard Court 3",
+    600
+   ],
+   [
+    "Hard Court 3",
+    660
+   ]
+  ],
+  "langley|hard-courts|2026-12-29": [
+   [
+    "Hard Court 3",
+    600
+   ],
+   [
+    "Hard Court 3",
+    660
+   ]
+  ],
+  "langley|hard-courts|2026-12-30": [
+   [
+    "Hard Court 3",
+    600
+   ],
+   [
+    "Hard Court 3",
+    660
+   ]
+  ],
   "langley|hard-courts|2026-12-31": [],
   "langley|hard-courts|2027-01-01": [],
   "surrey|hard-courts|2026-12-25": [],
