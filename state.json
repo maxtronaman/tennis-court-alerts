@@ -16,33 +16,24 @@
   ],
   "surrey|hard-courts|2026-12-28": [],
   "surrey|hard-courts|2026-12-29": [],
-  "surrey|hard-courts|2026-12-30": [
-   [
-    "Hard Court 1",
-    1320
-   ]
-  ],
+  "surrey|hard-courts|2026-12-30": [],
   "surrey|hard-courts|2026-12-31": [],
   "surrey|hard-courts|2027-01-01": [],
   "surrey|hard-courts|2027-01-02": [
    [
-    "Hard Court 1",
-    1260
+    "Hard Court 4",
+    600
+   ],
+   [
+    "Hard Court 3",
+    1080
    ],
    [
     "Hard Court 3",
     1260
-   ],
-   [
-    "Hard Court 1",
-    1320
    ],
    [
     "Hard Court 2",
-    1320
-   ],
-   [
-    "Hard Court 3",
     1320
    ],
    [
@@ -56,16 +47,20 @@
   ],
   "surrey|hard-courts|2027-01-03": [
    [
-    "Hard Court 2",
-    720
+    "Hard Court 6",
+    600
    ],
    [
-    "Hard Court 3",
-    720
+    "Hard Court 6",
+    660
    ],
    [
     "Hard Court 6",
     720
+   ],
+   [
+    "Hard Court 5",
+    780
    ]
   ]
  },
