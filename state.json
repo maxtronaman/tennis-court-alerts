@@ -16,7 +16,12 @@
   "langley|hard-courts|2026-12-31": [],
   "langley|hard-courts|2027-01-01": [],
   "langley|hard-courts|2027-01-02": [],
-  "langley|hard-courts|2027-01-03": [],
+  "langley|hard-courts|2027-01-03": [
+   [
+    "Hard Court 3",
+    1200
+   ]
+  ],
   "surrey|hard-courts|2026-12-27": [],
   "surrey|hard-courts|2026-12-28": [],
   "surrey|hard-courts|2026-12-29": [],
@@ -37,14 +42,6 @@
    [
     "Hard Court 4",
     960
-   ],
-   [
-    "Hard Court 3",
-    1020
-   ],
-   [
-    "Hard Court 3",
-    1080
    ],
    [
     "Hard Court 5",
