@@ -3,10 +3,6 @@
   "langley|hard-courts|2026-12-27": [
    [
     "Hard Court 6",
-    1260
-   ],
-   [
-    "Hard Court 6",
     1320
    ]
   ],
@@ -18,8 +14,16 @@
   "langley|hard-courts|2027-01-02": [],
   "langley|hard-courts|2027-01-03": [
    [
-    "Hard Court 3",
-    1200
+    "Hard Court 4",
+    1260
+   ],
+   [
+    "Hard Court 5",
+    1260
+   ],
+   [
+    "Hard Court 6",
+    1260
    ]
   ],
   "surrey|hard-courts|2026-12-27": [],
@@ -35,18 +39,6 @@
    ]
   ],
   "surrey|hard-courts|2027-01-03": [
-   [
-    "Hard Court 4",
-    900
-   ],
-   [
-    "Hard Court 4",
-    960
-   ],
-   [
-    "Hard Court 5",
-    1080
-   ],
    [
     "Hard Court 5",
     1140
@@ -70,6 +62,26 @@
    [
     "Hard Court 6",
     1200
+   ],
+   [
+    "Hard Court 1",
+    1260
+   ],
+   [
+    "Hard Court 2",
+    1260
+   ],
+   [
+    "Hard Court 4",
+    1260
+   ],
+   [
+    "Hard Court 5",
+    1260
+   ],
+   [
+    "Hard Court 6",
+    1260
    ]
   ]
  },
