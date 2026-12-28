@@ -2,31 +2,18 @@
  "days": {
   "langley|hard-courts|2026-12-27": [],
   "langley|hard-courts|2026-12-28": [],
-  "langley|hard-courts|2026-12-29": [
-   [
-    "Hard Court 3",
-    720
-   ]
-  ],
+  "langley|hard-courts|2026-12-29": [],
   "langley|hard-courts|2026-12-30": [],
   "langley|hard-courts|2026-12-31": [],
   "langley|hard-courts|2027-01-01": [],
   "langley|hard-courts|2027-01-02": [],
   "langley|hard-courts|2027-01-03": [
    [
-    "Hard Court 4",
-    1260
-   ],
-   [
     "Hard Court 1",
     1320
    ],
    [
     "Hard Court 2",
-    1320
-   ],
-   [
-    "Hard Court 4",
     1320
    ],
    [
@@ -47,10 +34,6 @@
   "surrey|hard-courts|2027-01-02": [],
   "surrey|hard-courts|2027-01-03": [
    [
-    "Hard Court 1",
-    1200
-   ],
-   [
     "Hard Court 2",
     1200
    ],
@@ -63,10 +46,6 @@
     1200
    ],
    [
-    "Hard Court 1",
-    1260
-   ],
-   [
     "Hard Court 2",
     1260
    ],
@@ -77,14 +56,6 @@
    [
     "Hard Court 5",
     1260
-   ],
-   [
-    "Hard Court 6",
-    1260
-   ],
-   [
-    "Hard Court 1",
-    1320
    ],
    [
     "Hard Court 2",
