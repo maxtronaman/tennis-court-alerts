@@ -2,12 +2,7 @@
  "days": {
   "langley|hard-courts|2026-12-27": [],
   "langley|hard-courts|2026-12-28": [],
-  "langley|hard-courts|2026-12-29": [
-   [
-    "Hard Court 6",
-    660
-   ]
-  ],
+  "langley|hard-courts|2026-12-29": [],
   "langley|hard-courts|2026-12-30": [],
   "langley|hard-courts|2026-12-31": [],
   "langley|hard-courts|2027-01-01": [],
@@ -27,10 +22,6 @@
    [
     "Hard Court 4",
     1320
-   ],
-   [
-    "Hard Court 6",
-    1320
    ]
   ],
   "surrey|hard-courts|2027-01-03": [
@@ -40,10 +31,6 @@
    ],
    [
     "Hard Court 2",
-    960
-   ],
-   [
-    "Hard Court 3",
     960
    ],
    [
